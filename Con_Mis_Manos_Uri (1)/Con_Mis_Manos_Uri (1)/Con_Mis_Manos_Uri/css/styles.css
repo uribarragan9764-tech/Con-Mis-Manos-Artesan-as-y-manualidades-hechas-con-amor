@@ -1,0 +1,211 @@
+/* General */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #bfa4fc;
+    color: #333;
+}
+
+/* Encabezado */
+header {
+    text-align: center;
+    padding: 2rem;
+    background: #5723b8;
+    color: white;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    font-family: "Parisienne", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.p1{
+ margin: 0;
+    font-size: 2.5rem;
+    font-family: "Parisienne", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+/* Navegación */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    background: hsl(256, 100%, 71%);
+    padding: 1rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Barra de búsqueda */
+.search-bar {
+    text-align: center;
+    padding: 1rem;
+}
+
+.search-bar input {
+    padding: 0.5rem;
+    width: 200px;
+}
+
+.search-bar button {
+    padding: 0.5rem 1rem;
+    background: #b2a0ff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.search-bar button:hover {
+    background: #f9b5ff;
+}
+
+/* Inicio */
+.inicio {
+    text-align: center;
+    padding: 2rem;
+}
+
+.inicio .portada {
+    max-width: 90%;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+}
+
+/* Productos */
+#productos {
+    padding: 2rem;
+    background: #ffbdfc;
+}
+
+#productos h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.productos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+}
+
+.producto {
+    background: white;
+    padding: 1rem;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.producto img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
+}
+
+/* Redes */
+.redes {
+    padding: 2rem;
+    text-align: center;
+}
+
+.redes ul {
+    list-style: none;
+    padding: 0;
+}
+
+.redes li {
+    margin: 0.5rem 0;
+}
+
+.redes a {
+    color: #3f0179;
+    text-decoration: none;
+}
+
+/* Contactos */
+.contactos {
+    padding: 2rem;
+    background: #ffcefb;
+}
+
+.contactos form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.contactos input,
+.contactos textarea {
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.contactos button {
+    padding: 0.8rem;
+    background: #fac7ff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.contactos button:hover {
+    background: #a7d4ff;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 1rem;
+    background: #82bcff;
+    color: white;
+}
+
+.button {
+color: #ffffff;
+background-color: #4884bd;
+border: #2f00ff;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+.Datos  {
+text-align: center;
+font-size: 20;
+font-family: 'Times New Roman', Times, serif;
+}
+
+.imgdatos {
+align-items: center;
+
+
+}
+
+.Perfil {
+font-family: "Parisienne", cursive;
+text-align: center;
+font-size: 60px;
+}
+
+.compras {
+background-color: #7f6ce9;
+
+
+}
+
+
